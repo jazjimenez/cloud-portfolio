@@ -1,0 +1,113 @@
+{
+  "name": "Jaztin Jimenez",
+  "role": "CS Student · NLP Research & Full-Stack Web",
+  "tagline": "I build language tools for Filipino and the web apps around them.",
+  "education": {
+    "degree": "B.S. Computer Science (Software Technology)",
+    "institution": "De La Salle University",
+    "graduation": "2027"
+  },
+  "location": "Manila, Philippines",
+  "certifications": [
+    "AWS Certified Cloud Practitioner"
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/jazjimenez" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jazjimenez" },
+    { "label": "Portfolio", "url": "https://jazjimenez.github.io" }
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "NLP & Speech · Full-Stack · Cloud",
+      "sub": "Python · Rust · TypeScript · Java · SQL"
+    },
+    {
+      "label": "Publications",
+      "value": "IEEE TENCON 2026 & AILRIC 2026 SRW",
+      "sub": "2 peer-reviewed research papers"
+    },
+    {
+      "label": "Cloud & DevOps",
+      "value": "AWS Certified Cloud Practitioner",
+      "sub": "Terraform · GitHub Actions · Serverless"
+    }
+  ],
+  "work": [
+    {
+      "name": "TagaBaybay",
+      "repo": "https://github.com/Mango-Cats/tagabaybay",
+      "kind": "Research · IEEE TENCON 2026",
+      "what": "Rule-based system that rewrites English loanwords into standard Filipino spelling. Achieved 3.34% character error rate on a new 2,319-word gold standard, beating regex, ablation, and LLM baselines.",
+      "mine": "Built the morphology module and morphology-aware phoneme-to-grapheme alignment.",
+      "stack": ["Rust", "Python", "spaCy", "NLTK"]
+    },
+    {
+      "name": "Corpus-Switch",
+      "repo": "",
+      "kind": "Undergraduate Thesis · AILRIC 2026 SRW",
+      "what": "First Filipino-English code-switched audio-visual speech corpus: 11.3 hours, 8,314 segments, labelled by a LoRA-tuned MMS-LLaMA and corrected by human review.",
+      "mine": "Fine-tuned AV-HuBERT for audio-visual recognition (37.8% WER; video cuts WER by 4.3 pts), built the gold standard (κ 1.00) and labeler fine-tuning set, and co-built the review tool cutting WER from 23.6% to 8.1%.",
+      "stack": ["Python", "PyTorch", "AV-HuBERT", "LoRA", "Svelte"]
+    },
+    {
+      "name": "Archers Network Website",
+      "repo": "",
+      "kind": "Senior Full-Stack Developer · DLSU's Online TV Network",
+      "what": "Organization website, CMS, and backend deployed on AWS.",
+      "mine": "Designed the backend and database, built the CMS, established the team's Scrum workflow, and onboarded interns.",
+      "stack": ["JavaScript", "Python", "AWS"]
+    },
+    {
+      "name": "DB Poultry Farm",
+      "repo": "https://github.com/DB-Poultry/DB-Poultry",
+      "kind": "Client Project · Team of 9",
+      "what": "Desktop application replacing a poultry farm's paper logbooks for supplies, mortality, and expenses.",
+      "mine": "Authored requirements (SRS), designed the PostgreSQL schema, wrote JUnit 5 tests, and built GitHub Actions CI.",
+      "stack": ["Java", "Kotlin", "JavaFX", "PostgreSQL"]
+    },
+    {
+      "name": "Hakbang",
+      "repo": "https://github.com/jazjimenez/hakbang-demo",
+      "demo": "https://jazjimenez.github.io/hakbang-demo",
+      "kind": "Startup Venture · Co-founder & CMO",
+      "what": "Train-to-hire platform concept matching fresh graduates with employers who train, then hire them.",
+      "mine": "Built the clickable prototype (job seeker, employer, and admin flows) in Filipino and English.",
+      "stack": ["React", "TypeScript", "Tailwind", "Playwright"]
+    },
+    {
+      "name": "Minecraft Server Discord Bot",
+      "repo": "https://github.com/jazjimenez/Minecraft-Server-Discord-Bot",
+      "kind": "Side Project",
+      "what": "Discord bot that starts and stops Minecraft servers hosted on AWS.",
+      "mine": "Solo build.",
+      "stack": ["Python", "AWS"]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": ["Python", "Rust", "TypeScript", "JavaScript", "Java", "Kotlin", "SQL"]
+    },
+    {
+      "group": "ML / NLP & Speech",
+      "items": ["PyTorch", "AV-HuBERT", "LoRA", "spaCy", "NLTK"]
+    },
+    {
+      "group": "Web & Testing",
+      "items": ["React", "Svelte", "Tailwind CSS", "Playwright", "JUnit 5"]
+    },
+    {
+      "group": "Cloud & Infrastructure",
+      "items": ["AWS", "Cloudflare Workers / R2 / D1", "Terraform", "GitHub Actions", "PostgreSQL"]
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Shared Task Chair",
+      "org": "AILRIC 2026 (AI in Language Research International Conference)",
+      "details": "Ran peer review for 6 submissions from 18 authors."
+    }
+  ],
+  "cta": "Open to internships, research collaborations, and engineering teams."
+}

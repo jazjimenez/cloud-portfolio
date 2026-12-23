@@ -1,0 +1,8 @@
+cloudflare_account_id = "your-cloudflare-account-id"
+project_name          = "jazjimenez-cloud-resume"
+r2_location           = "apac"
+d1_location_hint      = "apac"
+
+# Optional — leave empty to use your free *.workers.dev URL
+# custom_domain = "resume.yourdomain.com"
+# zone_id       = "your-cloudflare-zone-id"

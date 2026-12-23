@@ -1,0 +1,6 @@
+# Copy to backend.hcl (gitignored) when running Terraform locally with R2 remote state:
+#   terraform init -backend-config=backend.hcl
+bucket     = "jazjimenez-tfstate"
+endpoints  = { s3 = "https://<YOUR_CLOUDFLARE_ACCOUNT_ID>.r2.cloudflarestorage.com" }
+access_key = "<YOUR_R2_S3_ACCESS_KEY_ID>"
+secret_key = "<YOUR_R2_S3_SECRET_ACCESS_KEY>"

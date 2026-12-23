@@ -1,0 +1,19 @@
+{
+  "name": "jazjimenez-cloud-resume",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless resume site on Cloudflare (R2 + Edge CDN + Worker + D1 + Terraform + GitHub Actions)",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "test": "node --test worker/test/*.test.mjs",
+    "dev:site": "node scripts/build-site.mjs && npx wrangler dev --config worker/wrangler.toml",
+    "upload:r2": "node scripts/upload-r2.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

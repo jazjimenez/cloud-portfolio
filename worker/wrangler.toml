@@ -1,0 +1,16 @@
+name = "jazjimenez-cloud-resume"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "SITE_BUCKET"
+bucket_name = "jazjimenez-cloud-resume-site"
+
+[[d1_databases]]
+binding = "VISITS_DB"
+database_name = "jazjimenez-cloud-resume-visits"
+# Replace with your Terraform output `d1_database_id` when running remote wrangler commands locally,
+# or pass the database name directly to `wrangler d1 migrations apply`.
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
