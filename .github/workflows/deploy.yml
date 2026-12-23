@@ -104,12 +104,13 @@ jobs:
         run: npm run upload:r2
 
       - name: Post-deploy smoke test
-        if: ${{ vars.SITE_URL != '' }}
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://jazjimenez-cloud-resume.jztnjmnz.workers.dev' }}
         run: |
           set -euo pipefail
-          curl -fsS "${SITE_URL}/api/health" | grep -q '"status":"ok"'
-          curl -fsS "${SITE_URL}/api/visits" | grep -q '"count":'
-          curl -fsSI "${SITE_URL}/" | grep -qi 'content-type: text/html'
-          echo "Smoke test passed for ${SITE_URL}"
+          BASE_URL="${SITE_URL%/}"
+          curl -fsS "${BASE_URL}/api/health" | grep -q '"status":"ok"'
+          curl -fsS "${BASE_URL}/api/visits" | grep -q '"count":'
+          curl -fsS "${BASE_URL}/api/badge.svg" | grep -q '<svg'
+          curl -fsSI "${BASE_URL}/" | grep -qi 'content-type: text/html'
+          echo "Smoke test passed for ${BASE_URL}"
