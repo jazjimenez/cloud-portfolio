@@ -58,11 +58,25 @@ jobs:
       - name: Export Terraform outputs
         id: tf
         working-directory: infra
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
-          echo "r2_bucket=$(terraform output -raw r2_bucket_name)" >> "$GITHUB_OUTPUT"
-          echo "d1_id=$(terraform output -raw d1_database_id)" >> "$GITHUB_OUTPUT"
-          echo "d1_name=$(terraform output -raw d1_database_name)" >> "$GITHUB_OUTPUT"
-          echo "worker_name=$(terraform output -raw worker_script_name)" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          R2_BUCKET="$(terraform output -raw r2_bucket_name)"
+          D1_ID="$(terraform output -raw d1_database_id)"
+          D1_NAME="$(terraform output -raw d1_database_name)"
+          WORKER_NAME="$(terraform output -raw worker_script_name)"
+          test -n "$R2_BUCKET"
+          test -n "$D1_ID"
+          test -n "$D1_NAME"
+          test -n "$WORKER_NAME"
+          {
+            echo "r2_bucket=${R2_BUCKET}"
+            echo "d1_id=${D1_ID}"
+            echo "d1_name=${D1_NAME}"
+            echo "worker_name=${WORKER_NAME}"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Apply D1 database migrations
         env:
